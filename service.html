@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUX WATCHES Servis Markazi va Trade-In — Shveytsariya soatlarini ta'mirlash, repassaj, polishing va eski soatni yangisiga almashtirish xizmati.">
+    <meta name="keywords" content="soat ta'mirlash Toshkent, Rolex servis, Trade-In soatlar, LUX WATCHES ustaxona">
+    <title>Servis Markazi &amp; Trade-In | LUX WATCHES</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="service-page">
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="top-promo-bar">
+        <div class="container promo-inner">
+            <div class="promo-badge">
+                <span class="pulse-dot"></span> WOSTEP SERTIFIKATLANGAN SERVIS
+            </div>
+            <p class="promo-text">
+                Barcha mexanik soatlar uchun <strong>bepul kompyuter diagnostikasi</strong> va germetiklik tekshiruvi!
+            </p>
+            <div class="promo-contacts">
+                <a href="tel:+998712008899"><i class="fa-solid fa-phone-volume"></i> +998 (71) 200-88-99</a>
+                <span class="divider">|</span>
+                <a href="contact.html"><i class="fa-solid fa-location-dot"></i> Toshkent, Amir Temur 107B</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN HEADER & NAVIGATION (5 PAGES) ==================== -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo" aria-label="LUX WATCHES Bosh sahifa">
+                <div class="logo-icon-wrap">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="logo-text-wrap">
+                    <span class="logo-title">LUX <span>WATCHES</span></span>
+                    <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="products.html" class="nav-link">Katalog <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-col">
+                                    <h4>Brendlar bo'yicha</h4>
+                                    <ul>
+                                        <li><a href="products.html?brand=Rolex">Rolex Geneve</a></li>
+                                        <li><a href="products.html?brand=Omega">Omega Seamaster</a></li>
+                                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer Carrera</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col">
+                                    <h4>Mexanizm turi</h4>
+                                    <ul>
+                                        <li><a href="products.html?type=Avtomatik">Avtomatik Mexanika</a></li>
+                                        <li><a href="products.html?type=Xronograf">Sport Xronograf</a></li>
+                                        <li><a href="products.html?type=Mexanika">Qo'l Mexanikasi</a></li>
+                                        <li><a href="products.html?type=Kvars">Shveytsariya Kvarsi</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-banner">
+                                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=500&q=80" alt="Eksklyuziv Soat">
+                                    <div class="dropdown-banner-info">
+                                        <span class="tag-bright">LIMITED EDITION</span>
+                                        <h5>Oltin Kolleksiya</h5>
+                                        <a href="products.html" class="btn-mini">Ko'rish &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="service.html" class="nav-link active">Servis &amp; Trade-In</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Biz haqimizda</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn search-trigger" id="openSearchBtn" aria-label="Qidirish" title="Soat qidirish">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="action-btn wishlist-trigger" id="openWishlistBtn" aria-label="Sevimlilar" title="Sevimli soatlar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge-count badge-pink" id="wishlistCount">0</span>
+                </button>
+                <button class="action-btn cart-trigger" id="openCartBtn" aria-label="Savatcha" title="Savatchani ochish">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge-count badge-gold" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE HERO BANNER ==================== -->
+    <section class="page-banner">
+        <div class="container page-banner-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Bosh sahifa</a>
+                <span>/</span>
+                <span class="current">Servis &amp; Trade-In</span>
+            </div>
+            <h1 class="page-title">Shveytsariya <span class="text-gradient-cyan">Servis Markazi</span> &amp; <span class="text-gradient-gold">Trade-In</span></h1>
+            <p class="page-subtitle">
+                Jenevada malaka oshirgan ustalarimiz soatingizga ikkinchi hayot bag'ishlaydi yoki eski original soatingizni yangi kolleksiyaga almashtirib beradi.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICE PACKAGES (3 BRIGHT TIERS) ==================== -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-emerald">TEXNIK XIZMAT TARIFLARI</span>
+                <h2 class="section-title">Soatsozlik Xizmat Paketlari</h2>
+                <p class="section-subtitle">Barcha ishlar faqat original Shveytsariya ehtiyot qismlari va Moebius sintetik moylari bilan bajariladi.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Package 1 -->
+                <div class="feature-box" style="border-top: 5px solid var(--cyan-electric);">
+                    <span class="section-kicker kicker-cyan">EKSPREESS XIZMAT</span>
+                    <h3>Diagnostika &amp; Germetiklik</h3>
+                    <div class="floating-price" style="margin: 14px 0;">
+                        <span class="price-now" style="font-size: 1.75rem; color: var(--cyan-electric);">$45</span>
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">/ 45 daqiqa</span>
+                    </div>
+                    <ul class="footer-links" style="margin-bottom: 24px;">
+                        <li><i class="fa-solid fa-check text-emerald"></i> Witschi Chronoscope aniqlik testi</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> 30 ATM gacha vakuum suv testi</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> Magnitlanishdan tozalash (Demagnetization)</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> Bilaguzukni ultratovushli yuvish</li>
+                    </ul>
+                    <a href="#tradeInSection" class="btn btn-outline-bright btn-block">Ustaga Yozilish</a>
+                </div>
+
+                <!-- Package 2 (Popular) -->
+                <div class="feature-box" style="border: 2px solid var(--gold-primary); background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);">
+                    <span class="section-kicker kicker-gold">ENG MASHHUR</span>
+                    <h3>To'liq Repassaj (Overhaul)</h3>
+                    <div class="floating-price" style="margin: 14px 0;">
+                        <span class="price-now" style="font-size: 1.75rem;">$320</span>
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">/ 5–7 ish kuni</span>
+                    </div>
+                    <ul class="footer-links" style="margin-bottom: 24px;">
+                        <li><i class="fa-solid fa-check text-emerald"></i> Mexanizmni 100% qismlarga ajratish</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> 5 bosqichli kimyoviy tozalash</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> Barcha rezina prokladkalarni almashtirish</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> <strong>24 oylik rasmiy kafolat taloni</strong></li>
+                    </ul>
+                    <a href="#tradeInSection" class="btn btn-primary-bright btn-block">Buyurtma Berish</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="feature-box" style="border-top: 5px solid var(--emerald-bright);">
+                    <span class="section-kicker kicker-emerald">ESTETIK TIKLASH</span>
+                    <h3>Zavod Darajasida Polishing</h3>
+                    <div class="floating-price" style="margin: 14px 0;">
+                        <span class="price-now" style="font-size: 1.75rem; color: #059669;">$180</span>
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">/ 2–3 ish kuni</span>
+                    </div>
+                    <ul class="footer-links" style="margin-bottom: 24px;">
+                        <li><i class="fa-solid fa-check text-emerald"></i> Lazerli mikro-payvandlash (chuqur tirnalishlar)</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> Satin va oyna jilolarini qayta tiklash</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> 904L po'lat, oltin va platina uchun</li>
+                        <li><i class="fa-solid fa-check text-emerald"></i> Anti-reflektiv shisha tekshiruvi</li>
+                    </ul>
+                    <a href="#tradeInSection" class="btn btn-outline-bright btn-block">Ustaga Yozilish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WORKSHOP VISUAL & 4 STEPS ==================== -->
+    <section class="section-padding bg-soft-bright">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-visual">
+                    <div class="story-main-img">
+                        <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=900&q=85" alt="Mexanik Soat Kalibri Ustaxonada">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-num">24 Oy</span>
+                        <span class="exp-text">Servis Kafolati</span>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <span class="section-kicker kicker-cyan">QANDAY ISHLAYMIZ?</span>
+                    <h2>4 Bosqichli Shveytsariya Standarti</h2>
+                    <p>Har bir soat ustaxonamizga kirgan paytdan boshlab video-fiksatsiya ostida tekshiriladi va mijozga batafsil texnik hisobot taqdim etiladi.</p>
+
+                    <div class="story-pillars">
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-gold"><strong>01</strong></div>
+                            <div>
+                                <h4>Qabul va Mikroskopik Ko'rik</h4>
+                                <p>Korpus, shisha va kalibr holati 40x mikroskop ostida suratga olinadi.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-cyan"><strong>02</strong></div>
+                            <div>
+                                <h4>Aniq Smeta va Muddatni Kelishish</h4>
+                                <p>Ish boshlanishidan oldin yakuniy narx va ehtiyot qismlar ro'yxati tasdiqlanadi.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-emerald"><strong>03</strong></div>
+                            <div>
+                                <h4>Clean-Room Sharoitida Yig'ish</h4>
+                                <p>Changdan himoyalangan maxsus laboratoriya xonasida yig'ish va moylash.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-orange"><strong>04</strong></div>
+                            <div>
+                                <h4>72 Soatlik Sinov Sikli</h4>
+                                <p>Cyclotest simulyatorida 6 xil holatda yurish aniqligi nazorat qilinadi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TRADE-IN & SERVICE CALCULATOR FORM ==================== -->
+    <section class="section-padding" id="tradeInSection">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Left: Trade-In Rules -->
+                <div class="boutique-info-card" style="background: linear-gradient(135deg, #fffbeb 0%, #ecfeff 100%);">
+                    <span class="section-kicker kicker-gold">TRADE-IN DASTURI</span>
+                    <h2>Eski Soatingizni Yangisiga Almashtiring</h2>
+                    <p>Kolleksiyangizni yangilashni xohlaysizmi? Original soatingizni bozor qiymatining <strong>85% gacha</strong> baholab, katalogimizdagi istalgan yangi modelga almashtirib beramiz.</p>
+
+                    <div class="contact-details-stack">
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-gold"><i class="fa-solid fa-bolt"></i></div>
+                            <div>
+                                <h4>30 Daqiqada Baholash</h4>
+                                <p>Butikimizga keling yoki soatingiz suratlarini yuboring — tezkor narx taklifini olasiz.</p>
+                            </div>
+                        </div>
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-cyan"><i class="fa-solid fa-file-shield"></i></div>
+                            <div>
+                                <h4>Quti va Hujjatlar Bo'lmasa Ham</h4>
+                                <p>Aslligi ustamiz tomonidan tasdiqlansa, hujjatsiz modellarni ham qabul qilamiz.</p>
+                            </div>
+                        </div>
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-emerald"><i class="fa-solid fa-wallet"></i></div>
+                            <div>
+                                <h4>Tezkor To'lov yoki Almashtirish</h4>
+                                <p>Farqini naqd, karta yoki 6 oylik bo'lib to'lash orqali qoplashingiz mumkin.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Request Form -->
+                <div class="contact-form-card">
+                    <h3>Trade-In Baholash yoki Servisga Yozilish</h3>
+                    <p>Soatingiz ma'lumotlarini kiriting — bosh ustamiz yoki baholovchi ekspertimiz sizga qo'ng'iroq qiladi.</p>
+
+                    <form id="serviceTradeInForm" class="bright-form">
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="srvRequestType">Xizmat turi *</label>
+                                <select id="srvRequestType" class="bright-select">
+                                    <option value="Trade-In Baholash">Trade-In (Soatni almashtirish / sotish)</option>
+                                    <option value="To'liq Repassaj">To'liq Repassaj ($320)</option>
+                                    <option value="Diagnostika">Diagnostika va Germetiklik ($45)</option>
+                                    <option value="Polishing">Zavod darajasida Polishing ($180)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="srvWatchBrand">Soatingiz brendi va modeli *</label>
+                                <input type="text" id="srvWatchBrand" placeholder="Masalan: Rolex Datejust 41" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="srvWatchYear">Ishlab chiqarilgan yili / Holati</label>
+                                <input type="text" id="srvWatchYear" placeholder="Masalan: 2022-yil, quti va hujjati bor">
+                            </div>
+                            <div class="form-group">
+                                <label for="srvClientPhone">Telefon raqamingiz *</label>
+                                <input type="tel" id="srvClientPhone" placeholder="+998 90 123 45 67" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="srvClientName">Ismingiz *</label>
+                            <input type="text" id="srvClientName" placeholder="Ismingizni kiriting" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary-bright btn-block btn-lg">
+                            <span>Arizani Yuborish</span>
+                            <i class="fa-solid fa-check-circle"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER (5 PAGES) ==================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <div class="logo-icon-wrap">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="logo-text-wrap">
+                            <span class="logo-title">LUX <span>WATCHES</span></span>
+                            <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                        </div>
+                    </a>
+                    <p class="footer-about">
+                        2016-yildan buyon O'zbekistonda Shveytsariya va jahon soatsozlik san'atining eng sara namunalarini rasmiy kafolat bilan taqdim etib kelmoqdamiz.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sahifalar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="products.html">Soatlar katalogi</a></li>
+                        <li><a href="service.html">Servis va Trade-In</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="contact.html">Aloqa va Butiklar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Mashhur Brendlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?brand=Rolex">Rolex</a></li>
+                        <li><a href="products.html?brand=Omega">Omega</a></li>
+                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Butik Manzili</h4>
+                    <ul class="footer-contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i><span>Toshkent sh., Amir Temur shoh ko'chasi, 107B</span></li>
+                        <li><i class="fa-solid fa-phone"></i><span>+998 (71) 200-88-99</span></li>
+                        <li><i class="fa-solid fa-clock"></i><span>Har kuni: 10:00 — 21:00</span></li>
+                        <li><i class="fa-solid fa-envelope"></i><span>service@luxwatches.uz</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUX WATCHES Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-badges">
+                    <span class="pay-pill">UZCARD</span>
+                    <span class="pay-pill">HUMO</span>
+                    <span class="pay-pill">VISA</span>
+                    <span class="pay-pill">MASTERCARD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== GLOBAL DRAWERS & MODALS ==================== -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Sizning Savatchangiz</h3>
+            <button class="close-drawer-btn" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="drawer-body" id="cartItemsContainer"></div>
+        <div class="drawer-footer">
+            <div class="cart-summary-row"><span>Yetkazib berish:</span><span class="text-emerald">Bepul</span></div>
+            <div class="cart-summary-row total-row"><span>Jami summa:</span><strong id="cartTotalPrice">$0</strong></div>
+            <button class="btn btn-primary-bright btn-block" id="checkoutBtn">Buyurtmani Rasmiylashtirish</button>
+        </div>
+    </aside>
+
+    <div class="modal-backdrop" id="quickViewModal">
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeQuickViewBtn">&times;</button>
+            <div class="modal-body-grid" id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <div class="search-modal" id="searchModal">
+        <button class="search-close" id="closeSearchBtn">&times;</button>
+        <div class="search-modal-inner">
+            <span class="section-kicker kicker-gold">TEZKOR QIDIRUV</span>
+            <h2>Qaysi soatni izlayapsiz?</h2>
+            <div class="search-input-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="globalSearchInput" placeholder="Masalan: Rolex Submariner, Omega, Oltin...">
+            </div>
+            <div class="search-results-list" id="globalSearchResults"></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="main.js"></script>
+</body>
+</html>

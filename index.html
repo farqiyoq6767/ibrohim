@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUX WATCHES — O'zbekistondagi rasmiy hashamatli va shveytsariya qo'l soatlari butiki. Original Rolex, Omega, Patek Philippe, Tag Heuer va boshqa brendlar.">
+    <meta name="keywords" content="LUX WATCHES, soatlar, qo'l soatlari, shveytsariya soatlari, Rolex Toshkent, hashamatli soatlar">
+    <meta name="author" content="LUX WATCHES Engineering Team">
+    <title>LUX WATCHES | Hashamatli va Original Qo'l Soatlar Butiki</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="top-promo-bar">
+        <div class="container promo-inner">
+            <div class="promo-badge">
+                <span class="pulse-dot"></span> YANGI KOLLEKSIYA 2026
+            </div>
+            <p class="promo-text">
+                Barcha Shveytsariya xronograflariga <strong>20% gacha yorqin chegirma</strong> va O'zbekiston bo'ylab bepul kuryerlik yetkazib berish!
+            </p>
+            <div class="promo-contacts">
+                <a href="tel:+998712008899"><i class="fa-solid fa-phone-volume"></i> +998 (71) 200-88-99</a>
+                <span class="divider">|</span>
+                <a href="about.html#boutique"><i class="fa-solid fa-location-dot"></i> Toshkent, Amir Temur 107</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN HEADER & NAVIGATION ==================== -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="brand-logo" aria-label="LUX WATCHES Bosh sahifa">
+                <div class="logo-icon-wrap">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="logo-text-wrap">
+                    <span class="logo-title">LUX <span>WATCHES</span></span>
+                    <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                </div>
+            </a>
+
+            <!-- Primary Navigation -->
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Bosh sahifa</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="products.html" class="nav-link">Katalog <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-col">
+                                    <h4>Brendlar bo'yicha</h4>
+                                    <ul>
+                                        <li><a href="products.html?brand=Rolex">Rolex Geneve</a></li>
+                                        <li><a href="products.html?brand=Omega">Omega Seamaster</a></li>
+                                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer Carrera</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col">
+                                    <h4>Mexanizm turi</h4>
+                                    <ul>
+                                        <li><a href="products.html?type=Avtomatik">Avtomatik Mexanika</a></li>
+                                        <li><a href="products.html?type=Xronograf">Sport Xronograf</a></li>
+                                        <li><a href="products.html?type=Kvars">Shveytsariya Kvarsi</a></li>
+                                        <li><a href="products.html?type=Skeleton">Skeleton (Ochiq kalibr)</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-banner">
+                                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=500&q=80" alt="Eksklyuziv Rolex Daytona">
+                                    <div class="dropdown-banner-info">
+                                        <span class="tag-bright">LIMITED EDITION</span>
+                                        <h5>Oltin Kolleksiya</h5>
+                                        <a href="products.html" class="btn-mini">Ko'rish &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="products.html?filter=bestseller" class="nav-link">Xit Sotuvlar</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Biz haqimizda</a></li>
+                    <li class="nav-item"><a href="about.html#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Action Icons -->
+            <div class="header-actions">
+                <button class="action-btn search-trigger" id="openSearchBtn" aria-label="Qidirish" title="Soat qidirish">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="action-btn wishlist-trigger" id="openWishlistBtn" aria-label="Sevimlilar" title="Sevimli soatlar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge-count badge-pink" id="wishlistCount">0</span>
+                </button>
+                <button class="action-btn cart-trigger" id="openCartBtn" aria-label="Savatcha" title="Savatchani ochish">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge-count badge-gold" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape-blob blob-gold"></div>
+            <div class="shape-blob blob-cyan"></div>
+            <div class="shape-blob blob-emerald"></div>
+        </div>
+
+        <div class="container hero-grid">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <div class="hero-pill">
+                    <i class="fa-solid fa-certificate"></i> 100% ORIGINAL SHVEYTSARIYA SIFATI
+                </div>
+                <h1 class="hero-title">
+                    Vaqtni <span class="text-gradient-gold">San'at</span> va <span class="text-gradient-cyan">Hashamat</span> Bilan Boshqaring
+                </h1>
+                <p class="hero-description">
+                    LUX WATCHES — dunyoning eng nufuzli soatsozlik uylarining eng sara modellarini bir joyda jamlagan rasmiy platforma. Har bir soniya mukammallikdan darak beradi.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="products.html" class="btn btn-primary-bright">
+                        <span>Kolleksiyani Ko'rish</span>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <a href="#featuredShowcase" class="btn btn-outline-bright">
+                        <i class="fa-solid fa-play"></i>
+                        <span>Hafta Xitlari</span>
+                    </a>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="150">150+</h3>
+                        <p class="stat-label">Eksklyuziv Modellar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">5 Yil</h3>
+                        <p class="stat-label">Rasmiy Kafolat</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">12,400+</h3>
+                        <p class="stat-label">Mamnun Mijozlar</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive Watch Showcase -->
+            <div class="hero-visual">
+                <div class="watch-stage-card">
+                    <div class="stage-ring ring-outer"></div>
+                    <div class="stage-ring ring-inner"></div>
+                    
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85" 
+                         alt="Rolex Submariner Date Luxury Watch" 
+                         class="hero-watch-img" 
+                         id="heroMainWatch">
+
+                    <!-- Interactive Feature Hotspots -->
+                    <div class="hotspot hotspot-1">
+                        <span class="hotspot-dot">+</span>
+                        <div class="hotspot-tooltip">
+                            <strong>Sapfir Shisha</strong>
+                            <p>Tirnalishga 100% chidamli anti-reflektiv qoplama</p>
+                        </div>
+                    </div>
+
+                    <div class="hotspot hotspot-2">
+                        <span class="hotspot-dot">+</span>
+                        <div class="hotspot-tooltip">
+                            <strong>Calibre 3235</strong>
+                            <p>70 soatlik quvvat zaxirasiga ega avtomatik mexanizm</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Price Tag -->
+                    <div class="hero-floating-card">
+                        <div class="floating-badge">YIL SOATI</div>
+                        <h4>Rolex Submariner Gold</h4>
+                        <div class="floating-price">
+                            <span class="price-now">$14,850</span>
+                            <span class="price-old">$16,500</span>
+                        </div>
+                        <button class="btn-quick-add" onclick="addToCartById(1)">
+                            <i class="fa-solid fa-cart-plus"></i> Savatchaga
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BRANDS MARQUEE / BAR ==================== -->
+    <section class="brands-strip">
+        <div class="container">
+            <p class="brands-caption">RASMIY HAMKOR VA BRENDLARIMIZ</p>
+            <div class="brands-grid">
+                <a href="products.html?brand=Rolex" class="brand-card">ROLEX</a>
+                <a href="products.html?brand=Patek Philippe" class="brand-card">PATEK PHILIPPE</a>
+                <a href="products.html?brand=Omega" class="brand-card">OMEGA</a>
+                <a href="products.html?brand=Audemars Piguet" class="brand-card">AUDEMARS PIGUET</a>
+                <a href="products.html?brand=Tag Heuer" class="brand-card">TAG HEUER</a>
+                <a href="products.html?brand=Hublot" class="brand-card">HUBLOT</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BRIGHT CATEGORIES SECTION ==================== -->
+    <section class="categories-section section-padding">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <span class="section-kicker kicker-cyan">USLUBINGIZNI TANLANG</span>
+                    <h2 class="section-title">Mashhur Yo'nalishlar</h2>
+                </div>
+                <a href="products.html" class="link-arrow">Barcha kategoriyalar <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Category 1 -->
+                <a href="products.html?category=classic" class="category-card card-gold">
+                    <div class="cat-content">
+                        <span class="cat-count">42 Model</span>
+                        <h3>Klassik &amp; Oltin</h3>
+                        <p>Rasmiy uchrashuvlar va yuqori maqom ramzi</p>
+                        <span class="cat-btn">Tanlash <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                    <div class="cat-image">
+                        <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=600&q=80" alt="Klassik Oltin Soat">
+                    </div>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="products.html?category=sport" class="category-card card-cyan">
+                    <div class="cat-content">
+                        <span class="cat-count">58 Model</span>
+                        <h3>Sport Xronograf</h3>
+                        <p>300m suv o'tkazmaslik va yuqori aniqlik</p>
+                        <span class="cat-btn">Tanlash <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                    <div class="cat-image">
+                        <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=600&q=80" alt="Sport Xronograf Soat">
+                    </div>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="products.html?category=skeleton" class="category-card card-emerald">
+                    <div class="cat-content">
+                        <span class="cat-count">24 Model</span>
+                        <h3>Skeleton Art</h3>
+                        <p>Har bir tishli g'ildirak harakatini kuzating</p>
+                        <span class="cat-btn">Tanlash <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                    <div class="cat-image">
+                        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=600&q=80" alt="Skeleton Mexanik Soat">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED WATCHES (FILTERABLE GRID) ==================== -->
+    <section class="featured-section section-padding bg-soft-bright" id="featuredShowcase">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-gold">TANLANGAN DURDONALAR</span>
+                <h2 class="section-title">Haftaning Eng Yorqin Soatlari</h2>
+                <p class="section-subtitle">Har bir model shveytsariyalik ustalar tomonidan qo'lda yig'ilgan va xalqaro sertifikat bilan ta'minlangan.</p>
+
+                <!-- Filter Tabs -->
+                <div class="filter-tabs" id="homeFilterTabs">
+                    <button class="filter-tab active" data-filter="all">Barchasi</button>
+                    <button class="filter-tab" data-filter="bestseller">Xit Sotuvlar</button>
+                    <button class="filter-tab" data-filter="new">Yangi Kelganlar</button>
+                    <button class="filter-tab" data-filter="sale">Chegirmadagi</button>
+                </div>
+            </div>
+
+            <!-- Products Grid (Populated dynamically by main.js + fallback HTML for SEO) -->
+            <div class="products-grid" id="homeProductsGrid">
+                <!-- Product 1 -->
+                <article class="product-card" data-category="bestseller">
+                    <div class="product-badges">
+                        <span class="badge badge-hot">XIT SOTUV</span>
+                        <span class="badge badge-discount">-10%</span>
+                    </div>
+                    <div class="product-actions-float">
+                        <button class="icon-circle wishlist-btn" onclick="toggleWishlist(1)" title="Sevimlilarga qo'shish">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="icon-circle quickview-btn" onclick="openQuickView(1)" title="Tezkor ko'rish">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="product-img-wrap" onclick="openQuickView(1)">
+                        <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=700&q=80" alt="Rolex Submariner Date" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-brand">ROLEX</span>
+                            <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0 (48)</span>
+                        </div>
+                        <h3 class="product-title"><a href="javascript:void(0)" onclick="openQuickView(1)">Submariner Date Oystersteel &amp; Gold</a></h3>
+                        <p class="product-specs">Avtomatik &bull; 41 mm &bull; 300m Suvga chidamli</p>
+                        <div class="product-bottom">
+                            <div class="product-price">
+                                <span class="current-price">$14,850</span>
+                                <span class="old-price">$16,500</span>
+                            </div>
+                            <button class="btn-add-cart" onclick="addToCartById(1)">
+                                <i class="fa-solid fa-bag-shopping"></i> Qo'shish
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" data-category="new">
+                    <div class="product-badges">
+                        <span class="badge badge-new">YANGI 2026</span>
+                    </div>
+                    <div class="product-actions-float">
+                        <button class="icon-circle wishlist-btn" onclick="toggleWishlist(2)" title="Sevimlilarga qo'shish">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="icon-circle quickview-btn" onclick="openQuickView(2)" title="Tezkor ko'rish">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="product-img-wrap" onclick="openQuickView(2)">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=700&q=80" alt="Omega Speedmaster Moonwatch" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-brand">OMEGA</span>
+                            <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9 (36)</span>
+                        </div>
+                        <h3 class="product-title"><a href="javascript:void(0)" onclick="openQuickView(2)">Speedmaster Moonwatch Professional</a></h3>
+                        <p class="product-specs">Xronograf &bull; 42 mm &bull; Sapfir shisha</p>
+                        <div class="product-bottom">
+                            <div class="product-price">
+                                <span class="current-price">$7,600</span>
+                            </div>
+                            <button class="btn-add-cart" onclick="addToCartById(2)">
+                                <i class="fa-solid fa-bag-shopping"></i> Qo'shish
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" data-category="bestseller">
+                    <div class="product-badges">
+                        <span class="badge badge-hot">EKSKLYUZIV</span>
+                    </div>
+                    <div class="product-actions-float">
+                        <button class="icon-circle wishlist-btn" onclick="toggleWishlist(3)" title="Sevimlilarga qo'shish">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="icon-circle quickview-btn" onclick="openQuickView(3)" title="Tezkor ko'rish">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="product-img-wrap" onclick="openQuickView(3)">
+                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80" alt="Patek Philippe Calatrava" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-brand">PATEK PHILIPPE</span>
+                            <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0 (19)</span>
+                        </div>
+                        <h3 class="product-title"><a href="javascript:void(0)" onclick="openQuickView(3)">Calatrava Rose Gold Classic</a></h3>
+                        <p class="product-specs">Mexanika &bull; 39 mm &bull; Timsoh terisi kamar</p>
+                        <div class="product-bottom">
+                            <div class="product-price">
+                                <span class="current-price">$28,900</span>
+                            </div>
+                            <button class="btn-add-cart" onclick="addToCartById(3)">
+                                <i class="fa-solid fa-bag-shopping"></i> Qo'shish
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" data-category="sale">
+                    <div class="product-badges">
+                        <span class="badge badge-discount">-15% AKSIYA</span>
+                    </div>
+                    <div class="product-actions-float">
+                        <button class="icon-circle wishlist-btn" onclick="toggleWishlist(4)" title="Sevimlilarga qo'shish">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="icon-circle quickview-btn" onclick="openQuickView(4)" title="Tezkor ko'rish">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="product-img-wrap" onclick="openQuickView(4)">
+                        <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?auto=format&fit=crop&w=700&q=80" alt="TAG Heuer Carrera Sport" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-brand">TAG HEUER</span>
+                            <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8 (54)</span>
+                        </div>
+                        <h3 class="product-title"><a href="javascript:void(0)" onclick="openQuickView(4)">Carrera Calibre Heuer 02 Blue</a></h3>
+                        <p class="product-specs">Avtomatik &bull; 44 mm &bull; Keramika bezel</p>
+                        <div class="product-bottom">
+                            <div class="product-price">
+                                <span class="current-price">$5,270</span>
+                                <span class="old-price">$6,200</span>
+                            </div>
+                            <button class="btn-add-cart" onclick="addToCartById(4)">
+                                <i class="fa-solid fa-bag-shopping"></i> Qo'shish
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-footer-center">
+                <a href="products.html" class="btn btn-primary-bright btn-lg">
+                    <span>To'liq Katalogga O'tish (45+ Model)</span>
+                    <i class="fa-solid fa-grid-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEAL OF THE WEEK (COUNTDOWN BANNER) ==================== -->
+    <section class="deal-banner-section section-padding">
+        <div class="container">
+            <div class="deal-banner-card">
+                <div class="deal-content">
+                    <span class="deal-tag"><i class="fa-solid fa-bolt"></i> HAFTA TAKLIFI &bull; CHEKLANGAN SONDA</span>
+                    <h2>Audemars Piguet Royal Oak Offshore</h2>
+                    <p>18 karatli pushti oltin korpus, "Méga Tapisserie" siferblat va 60 soatlik avtonom ishlash quvvati. Faqat shu hafta maxsus narxda.</p>
+
+                    <!-- Live Countdown Timer -->
+                    <div class="countdown-box" id="dealCountdown">
+                        <div class="time-unit">
+                            <span class="time-val" id="cdDays">04</span>
+                            <span class="time-label">Kun</span>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-unit">
+                            <span class="time-val" id="cdHours">18</span>
+                            <span class="time-label">Soat</span>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-unit">
+                            <span class="time-val" id="cdMinutes">45</span>
+                            <span class="time-label">Daqiqa</span>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-unit">
+                            <span class="time-val" id="cdSeconds">30</span>
+                            <span class="time-label">Soniya</span>
+                        </div>
+                    </div>
+
+                    <div class="deal-actions">
+                        <div class="deal-price-wrap">
+                            <span class="deal-price-new">$34,900</span>
+                            <span class="deal-price-old">$41,000</span>
+                        </div>
+                        <button class="btn btn-gold-glow" onclick="addToCartById(5)">
+                            <i class="fa-solid fa-crown"></i> Hoziroq Buyurtma Berish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="deal-visual">
+                    <div class="deal-glow-circle"></div>
+                    <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=800&q=85" alt="Audemars Piguet Royal Oak">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CRAFTSMANSHIP & WHY CHOOSE US ==================== -->
+    <section class="features-section section-padding bg-soft-bright">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-emerald">NEGA AYNAN LUX WATCHES?</span>
+                <h2 class="section-title">Mukammallik Har Bir Detalda</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon icon-gold">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>100% Asllik Sertifikati</h3>
+                    <p>Har bir soat xalqaro seriya raqami va Shveytsariya ishlab chiqaruvchisining rasmiy pasporti bilan taqdim etiladi.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon icon-cyan">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3>Rasmiy Servis Markazi</h3>
+                    <p>Jenevada malaka oshirgan soatsoz ustalarimiz 5 yil davomida bepul texnik ko'rik va moylash xizmatini ko'rsatadi.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon icon-emerald">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>Sug'urtalangan Yetkazish</h3>
+                    <p>Toshkent bo'ylab 2 soat ichida, O'zbekistonning barcha viloyatlariga 24 soat ichida maxsus qo'riqlanadigan kuryer orqali.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon icon-orange">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Trade-In Dasturi</h3>
+                    <p>Eski original soatingizni adolatli baholab, yangi kolleksiyadagi istalgan modelga almashtirish imkoniyati.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CLIENT TESTIMONIALS ==================== -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-cyan">MIJOZLARIMIZ FIKRI</span>
+                <h2 class="section-title">Ishonch Bilan Tanlangan Brend</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"LUX WATCHES butikidan Omega Seamaster xarid qildim. Xizmat ko'rsatish darajasi Yevropa butiklaridan qolishmaydi. Hujjatlar va seriya raqamini joyida tekshirib berishdi."</p>
+                    <div class="client-meta">
+                        <div class="client-avatar avatar-gold">JA</div>
+                        <div>
+                            <h5>Jamshid Alimov</h5>
+                            <span>Tadbirkor, Toshkent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"Turmush o'rtog'imning yubileyiga TAG Heuer Carrera buyurtma berdim. Maxsus sovg'a qutisida, atigi 1.5 soatda uyimizgacha olib kelib berishdi. Juda mamnunmiz!"</p>
+                    <div class="client-meta">
+                        <div class="client-avatar avatar-cyan">MK</div>
+                        <div>
+                            <h5>Malika Karimova</h5>
+                            <span>Arxitektor, Samarqand</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"Trade-In xizmati juda qulay ekan. Avvalgi soatimni topshirib, orzuimdagi Rolex Datejust modelini oldim. Professional jamoaga katta rahmat."</p>
+                    <div class="client-meta">
+                        <div class="client-avatar avatar-emerald">SR</div>
+                        <div>
+                            <h5>Sardor Rahimov</h5>
+                            <span>IT Direktor, Toshkent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VIP NEWSLETTER SECTION ==================== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box">
+                <div class="newsletter-text">
+                    <span class="badge-vip">VIP KLUB</span>
+                    <h2>Yopiq Auktsionlar va Yangi Modellardan Birinchi Bo'lib Xabardor Bo'ling</h2>
+                    <p>Obuna bo'ling va birinchi xaridingiz uchun <strong>$250 lik maxsus vaucher</strong>ga ega bo'ling.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="input-group-bright">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="newsletterEmail" placeholder="Elektron pochtangizni kiriting..." required>
+                        <button type="submit" class="btn btn-primary-bright">A'zo Bo'lish</button>
+                    </div>
+                    <small class="form-note">Spam yubormaymiz. Istalgan vaqtda obunani bekor qilishingiz mumkin.</small>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand Info -->
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <div class="logo-icon-wrap">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="logo-text-wrap">
+                            <span class="logo-title">LUX <span>WATCHES</span></span>
+                            <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                        </div>
+                    </a>
+                    <p class="footer-about">
+                        2016-yildan buyon O'zbekistonda Shveytsariya va jahon soatsozlik san'atining eng sara namunalarini rasmiy kafolat bilan taqdim etib kelmoqdamiz.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="products.html">Barcha soatlar katalogi</a></li>
+                        <li><a href="products.html?filter=bestseller">Xit sotuvlar</a></li>
+                        <li><a href="about.html">Kompaniya tarixi</a></li>
+                        <li><a href="about.html#service">Servis va ta'mirlash</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Brands -->
+                <div class="footer-col">
+                    <h4>Mashhur Brendlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?brand=Rolex">Rolex</a></li>
+                        <li><a href="products.html?brand=Omega">Omega</a></li>
+                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact & Hours -->
+                <div class="footer-col">
+                    <h4>Butik Manzili</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi, 107B</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+998 (71) 200-88-99</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 10:00 — 21:00 (Dam olish kunlarisiz)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>vip@luxwatches.uz</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUX WATCHES Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-badges">
+                    <span class="pay-pill">UZCARD</span>
+                    <span class="pay-pill">HUMO</span>
+                    <span class="pay-pill">VISA</span>
+                    <span class="pay-pill">MASTERCARD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Sizning Savatchangiz</h3>
+            <button class="close-drawer-btn" id="closeCartBtn" aria-label="Yopish">&times;</button>
+        </div>
+        <div class="drawer-body" id="cartItemsContainer">
+            <!-- Dynamic Cart Items -->
+        </div>
+        <div class="drawer-footer">
+            <div class="cart-summary-row">
+                <span>Yetkazib berish:</span>
+                <span class="text-emerald">Bepul (Sug'urtalangan)</span>
+            </div>
+            <div class="cart-summary-row total-row">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">$0</strong>
+            </div>
+            <button class="btn btn-primary-bright btn-block" id="checkoutBtn">
+                <span>Buyurtmani Rasmiylashtirish</span>
+                <i class="fa-solid fa-lock"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== QUICK VIEW MODAL ==================== -->
+    <div class="modal-backdrop" id="quickViewModal">
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeQuickViewBtn">&times;</button>
+            <div class="modal-body-grid" id="quickViewContent">
+                <!-- Dynamic Watch Details -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SEARCH OVERLAY MODAL ==================== -->
+    <div class="search-modal" id="searchModal">
+        <button class="search-close" id="closeSearchBtn">&times;</button>
+        <div class="search-modal-inner">
+            <span class="section-kicker kicker-gold">TEZKOR QIDIRUV</span>
+            <h2>Qaysi soatni izlayapsiz?</h2>
+            <div class="search-input-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="globalSearchInput" placeholder="Masalan: Rolex Submariner, Omega, Oltin, Xronograf...">
+            </div>
+            <div class="search-results-list" id="globalSearchResults"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>

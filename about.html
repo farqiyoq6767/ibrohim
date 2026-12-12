@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUX WATCHES haqida — O'zbekistondagi rasmiy hashamatli soatlar butiki, Shveytsariya servis markazi, tariximiz va Toshkentdagi manzilimiz.">
+    <meta name="keywords" content="LUX WATCHES haqida, soat ustaxonasi Toshkent, shveytsariya soatlari servisi, LUX WATCHES aloqa">
+    <title>Biz Haqimizda &amp; Aloqa | LUX WATCHES</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="about-page">
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="top-promo-bar">
+        <div class="container promo-inner">
+            <div class="promo-badge">
+                <span class="pulse-dot"></span> 10 YILLIK TAJRIBA
+            </div>
+            <p class="promo-text">
+                Toshkent markazidagi Flagman Butikimizda <strong>bepul shaxsiy konsultatsiya</strong> va qahva ustida kolleksiya taqdimoti!
+            </p>
+            <div class="promo-contacts">
+                <a href="tel:+998712008899"><i class="fa-solid fa-phone-volume"></i> +998 (71) 200-88-99</a>
+                <span class="divider">|</span>
+                <a href="#boutique"><i class="fa-solid fa-location-dot"></i> Amir Temur 107B</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN HEADER & NAVIGATION ==================== -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo" aria-label="LUX WATCHES Bosh sahifa">
+                <div class="logo-icon-wrap">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="logo-text-wrap">
+                    <span class="logo-title">LUX <span>WATCHES</span></span>
+                    <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="products.html" class="nav-link">Katalog <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-col">
+                                    <h4>Brendlar bo'yicha</h4>
+                                    <ul>
+                                        <li><a href="products.html?brand=Rolex">Rolex Geneve</a></li>
+                                        <li><a href="products.html?brand=Omega">Omega Seamaster</a></li>
+                                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer Carrera</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col">
+                                    <h4>Mexanizm turi</h4>
+                                    <ul>
+                                        <li><a href="products.html?type=Avtomatik">Avtomatik Mexanika</a></li>
+                                        <li><a href="products.html?type=Xronograf">Sport Xronograf</a></li>
+                                        <li><a href="products.html?type=Mexanika">Qo'l Mexanikasi</a></li>
+                                        <li><a href="products.html?type=Kvars">Shveytsariya Kvarsi</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-banner">
+                                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=500&q=80" alt="Eksklyuziv Soat">
+                                    <div class="dropdown-banner-info">
+                                        <span class="tag-bright">LIMITED EDITION</span>
+                                        <h5>Oltin Kolleksiya</h5>
+                                        <a href="products.html" class="btn-mini">Ko'rish &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="products.html?filter=bestseller" class="nav-link">Xit Sotuvlar</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link active">Biz haqimizda</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn search-trigger" id="openSearchBtn" aria-label="Qidirish" title="Soat qidirish">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="action-btn wishlist-trigger" id="openWishlistBtn" aria-label="Sevimlilar" title="Sevimli soatlar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge-count badge-pink" id="wishlistCount">0</span>
+                </button>
+                <button class="action-btn cart-trigger" id="openCartBtn" aria-label="Savatcha" title="Savatchani ochish">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge-count badge-gold" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE HERO BANNER ==================== -->
+    <section class="page-banner banner-about">
+        <div class="banner-shapes">
+            <div class="blob-gold"></div>
+            <div class="blob-emerald"></div>
+        </div>
+        <div class="container page-banner-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Bosh sahifa</a>
+                <span>/</span>
+                <span class="current">Biz haqimizda</span>
+            </div>
+            <h1 class="page-title">Vaqtga Bo'lgan <span class="text-gradient-cyan">Muhabbat</span> va <span class="text-gradient-gold">Sadoqat</span></h1>
+            <p class="page-subtitle">
+                LUX WATCHES — 2016-yildan beri O'zbekistonda yuqori soatsozlik madaniyatini rivojlantirib kelayotgan ishonchli hamkoringiz.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== BRAND STORY & PHILOSOPHY ==================== -->
+    <section class="story-section section-padding">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-visual">
+                    <div class="story-main-img">
+                        <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=900&q=85" alt="Shveytsariya Mexanik Soat Ichki Tuzilishi">
+                    </div>
+                    <div class="story-floating-img">
+                        <img src="https://images.unsplash.com/photo-1548171915-e79a380a2a4b?auto=format&fit=crop&w=500&q=80" alt="Hashamatli Soat Detallari">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-num">10+</span>
+                        <span class="exp-text">Yillik Rasmiy Tajriba</span>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <span class="section-kicker kicker-gold">BIZNING MISSIYAMIZ</span>
+                    <h2>Har Bir Soniya Qadriga Yetadigan Insonlar Uchun</h2>
+                    <p class="lead-text">
+                        Soat — bu shunchaki vaqtni ko'rsatuvchi qurilma emas. U egasining didi, maqomi va kelajak avlodlarga qoldiriladigan oilaviy merosidir.
+                    </p>
+                    <p>
+                        2016-yilda Toshkentda tashkil etilgan <strong>LUX WATCHES</strong> bugungi kunda Markaziy Osiyodagi eng yirik hashamatli soatlar salonlaridan biriga aylandi. Biz to'g'ridan-to'g'ri Jeneva, Tsyurix va Parijdagi rasmiy distribyutorlar bilan ishlaymiz.
+                    </p>
+
+                    <div class="story-pillars">
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-gold"><i class="fa-solid fa-gem"></i></div>
+                            <div>
+                                <h4>100% Asllik Kafolati</h4>
+                                <p>Har bir model 7 bosqichli ekspertiza va xalqaro bazada tekshiruvdan o'tadi.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon icon-cyan"><i class="fa-solid fa-handshake"></i></div>
+                            <div>
+                                <h4>Shaxsiy Yondashuv</h4>
+                                <p>Kolleksionerlar uchun dunyo bo'ylab kamyob (Limited Edition) modellarni topib keltiramiz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPANY TIMELINE ==================== -->
+    <section class="timeline-section section-padding bg-soft-bright">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-cyan">RIVOJLANISH YO'LIMIZ</span>
+                <h2 class="section-title">LUX WATCHES Tarixi</h2>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="timeline-card">
+                    <span class="year-badge badge-gold">2016</span>
+                    <h3>Ilk Butik Ochilishi</h3>
+                    <p>Toshkent markazida 25 ta eksklyuziv Shveytsariya soatlari bilan birinchi LUX WATCHES saloni ish boshladi.</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="year-badge badge-cyan">2019</span>
+                    <h3>Rasmiy Servis Markazi</h3>
+                    <p>Shveytsariyadan keltirilgan Witschi diagnostika uskunalari bilan jihozlangan ilk sertifikatlangan ustaxona ochildi.</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="year-badge badge-emerald">2022</span>
+                    <h3>VIP Kolleksionerlar Klubi</h3>
+                    <p>10,000 dan ortiq doimiy mijozlar va yopiq taqdimotlar o'tkazuvchi LUX VIP klubi yo'lga qo'yildi.</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="year-badge badge-orange">2026</span>
+                    <h3>Raqamli Flagman Platforma</h3>
+                    <p>Onlayn katalog, Trade-In baholash va O'zbekiston bo'ylab sug'urtalangan tezkor yetkazib berish tizimi ishga tushdi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SWISS SERVICE CENTER ==================== -->
+    <section class="service-section section-padding" id="service">
+        <div class="container">
+            <div class="service-banner-box">
+                <div class="service-info">
+                    <span class="section-kicker kicker-emerald">RASMIY USTAXONA</span>
+                    <h2>Shveytsariya Standartidagi Servis Markazi</h2>
+                    <p>Mexanik soatlar xuddi jonli organizm kabi muntazam parvarishni talab qiladi. Bizning ustalarning barchasi Jenevadagi WOSTEP dasturi bo'yicha malaka oshirgan.</p>
+
+                    <div class="service-list-grid">
+                        <div class="srv-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Kompyuterlashtirilgan aniqlik diagnostikasi</span>
+                        </div>
+                        <div class="srv-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>10 ATM dan 100 ATM gacha germetiklik testi</span>
+                        </div>
+                        <div class="srv-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Oltin va 904L po'lat korpuslarni zavod darajasida polishing qilish</span>
+                        </div>
+                        <div class="srv-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Original Shveytsariya moylari bilan to'liq repassaj</span>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary-bright">
+                        <i class="fa-solid fa-wrench"></i> Ustaxona Ko'rigiga Yozilish
+                    </a>
+                </div>
+
+                <div class="service-visual">
+                    <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=800&q=85" alt="Soatsozlik Mexanizmi Va Diagnostika">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LEADERSHIP & EXPERTS TEAM ==================== -->
+    <section class="team-section section-padding bg-soft-bright">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-gold">PROFESSIONALLAR JAMOASI</span>
+                <h2 class="section-title">Sizning Ishonchli Ekspertlaringiz</h2>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar-box bg-grad-gold">
+                        <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?auto=format&fit=crop&w=600&q=80" alt="LUX WATCHES Kolleksiyasi">
+                        <span class="role-pill">ASOSCHI &amp; CEO</span>
+                    </div>
+                    <div class="team-body">
+                        <h3>Rustam Tursunov</h3>
+                        <p class="team-sub">15 yillik horologiya tajribasi</p>
+                        <p class="team-desc">Jeneva xalqaro soatsozlik ko'rgazmalari (Watches &amp; Wonders) doimiy eksperti va kolleksioner.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-avatar-box bg-grad-cyan">
+                        <img src="https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=600&q=80" alt="Bosh Soatsoz Ustaxona">
+                        <span class="role-pill">BOSH SOATSOZ</span>
+                    </div>
+                    <div class="team-body">
+                        <h3>Alisher Valiyev</h3>
+                        <p class="team-sub">WOSTEP Sertifikatlangan Master</p>
+                        <p class="team-desc">Murakkab xronograf va turbiyon mexanizmlarini tiklash hamda kalibrlash bo'yicha bosh mutaxassis.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-avatar-box bg-grad-emerald">
+                        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=600&q=80" alt="VIP Konsultant">
+                        <span class="role-pill">VIP KONSULTANT</span>
+                    </div>
+                    <div class="team-body">
+                        <h3>Nilufar Zokirova</h3>
+                        <p class="team-sub">Gemmolog va Stilist</p>
+                        <p class="team-desc">Qimmatbaho toshlar bilan bezatilgan eksklyuziv modellarni tanlash va investitsion portfel tuzish bo'yicha maslahatchi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BOUTIQUE LOCATION & CONTACT FORM ==================== -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid" id="boutique">
+                <!-- Left: Boutique Info -->
+                <div class="boutique-info-card">
+                    <span class="section-kicker kicker-cyan">TASHRIF BUYURING</span>
+                    <h2>Toshkent Flagman Butiki</h2>
+                    <p>Bizning shinam va xavfsiz showroomimizda 150 dan ortiq modellarni bilagingizga taqib ko'rishingiz mumkin.</p>
+
+                    <div class="contact-details-stack">
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-gold"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Manzilimiz</h4>
+                                <p>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi, 107B (Bodomzor metro bekati yonida)</p>
+                            </div>
+                        </div>
+
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-cyan"><i class="fa-solid fa-phone-volume"></i></div>
+                            <div>
+                                <h4>Telefon va Telegram</h4>
+                                <p>+998 (71) 200-88-99 &bull; @luxwatches_uz</p>
+                            </div>
+                        </div>
+
+                        <div class="c-detail-item">
+                            <div class="c-icon icon-emerald"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Ish Vaqti</h4>
+                                <p>Dushanba — Yakshanba: 10:00 dan 21:00 gacha</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stylized Visual Map Card -->
+                    <div class="stylized-map-box">
+                        <div class="map-pin-pulse">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>LUX WATCHES FLAGSHIP</span>
+                        </div>
+                        <p>Amir Temur shoh ko'chasi, 107B &bull; VIP Avtoturargoh mavjud</p>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Appointment / Inquiry Form -->
+                <div class="contact-form-card">
+                    <h3>Shaxsiy Uchrashuv yoki Savol Yuborish</h3>
+                    <p>Ma'lumotlaringizni qoldiring — shaxsiy menejerimiz 15 daqiqa ichida siz bilan bog'lanadi.</p>
+
+                    <form id="aboutContactForm" class="bright-form">
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="contactName">Ism va Familiyangiz *</label>
+                                <input type="text" id="contactName" placeholder="Masalan: Azizbek Karimov" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPhone">Telefon raqamingiz *</label>
+                                <input type="tel" id="contactPhone" placeholder="+998 90 123 45 67" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="contactSubject">Murojaat mavzusi</label>
+                                <select id="contactSubject" class="bright-select">
+                                    <option value="Soat xarid qilish">Soat xarid qilish bo'yicha</option>
+                                    <option value="Butikda uchrashuv">Butikda VIP uchrashuv belgilash</option>
+                                    <option value="Trade-In">Trade-In (Soat almashtirish)</option>
+                                    <option value="Servis markazi">Servis va ta'mirlash xizmati</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactBrand">Qiziqtirgan brend</label>
+                                <select id="contactBrand" class="bright-select">
+                                    <option value="Barchasi">Aniq tanlanmagan</option>
+                                    <option value="Rolex">Rolex</option>
+                                    <option value="Omega">Omega</option>
+                                    <option value="Patek Philippe">Patek Philippe</option>
+                                    <option value="Audemars Piguet">Audemars Piguet</option>
+                                    <option value="TAG Heuer">TAG Heuer</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Qo'shimcha izoh yoki savolingiz</label>
+                            <textarea id="contactMessage" rows="4" placeholder="Qaysi model sizni qiziqtirmoqda yoki qachon tashrif buyurmoqchisiz?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary-bright btn-block btn-lg">
+                            <span>So'rovni Yuborish</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ACCORDION SECTION ==================== -->
+    <section class="faq-section section-padding bg-soft-bright">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-kicker kicker-orange">KO'P BERILADIGAN SAVOLLAR</span>
+                <h2 class="section-title">Mijozlarimizni Qiziqtirgan Ma'lumotlar</h2>
+            </div>
+
+            <div class="faq-accordion" id="faqAccordion">
+                <div class="faq-item active">
+                    <button class="faq-question" type="button">
+                        <span>Soatlarning 100% original ekanligiga qanday kafolat berasiz?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Har bir soat ishlab chiqaruvchining rasmiy xalqaro kafolat kartasi, seriya raqami tushirilgan pasporti va original qutisi bilan taqdim etiladi. Xarid vaqtida ustamiz ishtirokida seriya raqamini rasmiy bazada tekshirib olishingiz mumkin.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>Bo'lib to'lash (Muddatli to'lov) yoki Trade-In xizmati bormi?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ha, doimiy mijozlarimiz uchun 6 oygacha foizsiz ichki bo'lib to'lash imkoniyati mavjud. Shuningdek, o'zingizdagi original Shveytsariya soatini keltirib, farqini to'lagan holda yangi modelga almashtirishingiz (Trade-In) mumkin.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>Viloyatlarga yetkazib berish xavfsizligi qanday ta'minlanadi?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Barcha jo'natmalar 100% qiymatda sug'urtalanadi va maxsus plombalangan xavfsizlik qutisida shaxsiy kuryer orqali qo'lingizga topshiriladi. Yetkazib berish mutlaqo bepul.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>Katalogda yo'q modelga buyurtma bersa bo'ladimi?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Albatta! Bizning Jeneva va Dubaydagi hamkorlarimiz orqali istalgan noyob yoki cheklangan nashrdagi (Limited Edition) modelni 7–14 ish kuni ichida O'zbekistonga keltirib beramiz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <div class="logo-icon-wrap">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="logo-text-wrap">
+                            <span class="logo-title">LUX <span>WATCHES</span></span>
+                            <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                        </div>
+                    </a>
+                    <p class="footer-about">
+                        2016-yildan buyon O'zbekistonda Shveytsariya va jahon soatsozlik san'atining eng sara namunalarini rasmiy kafolat bilan taqdim etib kelmoqdamiz.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="products.html">Barcha soatlar katalogi</a></li>
+                        <li><a href="products.html?filter=bestseller">Xit sotuvlar</a></li>
+                        <li><a href="about.html">Kompaniya tarixi</a></li>
+                        <li><a href="about.html#service">Servis va ta'mirlash</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Mashhur Brendlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?brand=Rolex">Rolex</a></li>
+                        <li><a href="products.html?brand=Omega">Omega</a></li>
+                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Butik Manzili</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi, 107B</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+998 (71) 200-88-99</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 10:00 — 21:00</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>vip@luxwatches.uz</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUX WATCHES Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-badges">
+                    <span class="pay-pill">UZCARD</span>
+                    <span class="pay-pill">HUMO</span>
+                    <span class="pay-pill">VISA</span>
+                    <span class="pay-pill">MASTERCARD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Sizning Savatchangiz</h3>
+            <button class="close-drawer-btn" id="closeCartBtn" aria-label="Yopish">&times;</button>
+        </div>
+        <div class="drawer-body" id="cartItemsContainer"></div>
+        <div class="drawer-footer">
+            <div class="cart-summary-row">
+                <span>Yetkazib berish:</span>
+                <span class="text-emerald">Bepul (Sug'urtalangan)</span>
+            </div>
+            <div class="cart-summary-row total-row">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">$0</strong>
+            </div>
+            <button class="btn btn-primary-bright btn-block" id="checkoutBtn">
+                <span>Buyurtmani Rasmiylashtirish</span>
+                <i class="fa-solid fa-lock"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== QUICK VIEW MODAL ==================== -->
+    <div class="modal-backdrop" id="quickViewModal">
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeQuickViewBtn">&times;</button>
+            <div class="modal-body-grid" id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- ==================== SEARCH OVERLAY MODAL ==================== -->
+    <div class="search-modal" id="searchModal">
+        <button class="search-close" id="closeSearchBtn">&times;</button>
+        <div class="search-modal-inner">
+            <span class="section-kicker kicker-gold">TEZKOR QIDIRUV</span>
+            <h2>Qaysi soatni izlayapsiz?</h2>
+            <div class="search-input-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="globalSearchInput" placeholder="Masalan: Rolex Submariner, Omega, Oltin, Xronograf...">
+            </div>
+            <div class="search-results-list" id="globalSearchResults"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+</html>

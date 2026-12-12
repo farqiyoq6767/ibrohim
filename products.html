@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUX WATCHES Katalogi — Rolex, Omega, Patek Philippe, Audemars Piguet, TAG Heuer va Hublot soatlarini tanlang, solishtiring va buyurtma bering.">
+    <meta name="keywords" content="soatlar katalogi, Rolex sotib olish, Omega soatlar, xronograf soatlar, LUX WATCHES katalog">
+    <title>Katalog — Barcha Soatlar | LUX WATCHES</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalog-page">
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="top-promo-bar">
+        <div class="container promo-inner">
+            <div class="promo-badge">
+                <span class="pulse-dot"></span> RASMIY KATALOG 2026
+            </div>
+            <p class="promo-text">
+                <strong>$5,000</strong> dan yuqori xaridlarga maxsus <strong>Charm Watch Roll</strong> (2 ta soatlik g'ilof) sovg'a qilinadi!
+            </p>
+            <div class="promo-contacts">
+                <a href="tel:+998712008899"><i class="fa-solid fa-phone-volume"></i> +998 (71) 200-88-99</a>
+                <span class="divider">|</span>
+                <a href="about.html#boutique"><i class="fa-solid fa-location-dot"></i> Butik manzili</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN HEADER & NAVIGATION ==================== -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo" aria-label="LUX WATCHES Bosh sahifa">
+                <div class="logo-icon-wrap">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="logo-text-wrap">
+                    <span class="logo-title">LUX <span>WATCHES</span></span>
+                    <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="products.html" class="nav-link active">Katalog <i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-col">
+                                    <h4>Brendlar bo'yicha</h4>
+                                    <ul>
+                                        <li><a href="products.html?brand=Rolex">Rolex Geneve</a></li>
+                                        <li><a href="products.html?brand=Omega">Omega Seamaster</a></li>
+                                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer Carrera</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col">
+                                    <h4>Mexanizm turi</h4>
+                                    <ul>
+                                        <li><a href="products.html?type=Avtomatik">Avtomatik Mexanika</a></li>
+                                        <li><a href="products.html?type=Xronograf">Sport Xronograf</a></li>
+                                        <li><a href="products.html?type=Mexanika">Qo'l Mexanikasi</a></li>
+                                        <li><a href="products.html?type=Kvars">Shveytsariya Kvarsi</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-banner">
+                                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=500&q=80" alt="Eksklyuziv Soat">
+                                    <div class="dropdown-banner-info">
+                                        <span class="tag-bright">LIMITED EDITION</span>
+                                        <h5>Oltin Kolleksiya</h5>
+                                        <a href="products.html?category=classic" class="btn-mini">Ko'rish &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="products.html?filter=bestseller" class="nav-link">Xit Sotuvlar</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Biz haqimizda</a></li>
+                    <li class="nav-item"><a href="about.html#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn search-trigger" id="openSearchBtn" aria-label="Qidirish" title="Soat qidirish">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="action-btn wishlist-trigger" id="openWishlistBtn" aria-label="Sevimlilar" title="Sevimli soatlar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge-count badge-pink" id="wishlistCount">0</span>
+                </button>
+                <button class="action-btn cart-trigger" id="openCartBtn" aria-label="Savatcha" title="Savatchani ochish">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge-count badge-gold" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE HERO BANNER ==================== -->
+    <section class="page-banner banner-catalog">
+        <div class="banner-shapes">
+            <div class="blob-gold"></div>
+            <div class="blob-cyan"></div>
+        </div>
+        <div class="container page-banner-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Bosh sahifa</a>
+                <span>/</span>
+                <span class="current">Soatlar Katalogi</span>
+            </div>
+            <h1 class="page-title">Soatlar <span class="text-gradient-gold">Katalogi</span></h1>
+            <p class="page-subtitle">
+                Dunyoga mashhur Shveytsariya va xalqaro brendlarning 100% original soatlarini filtrlang, solishtiring va ishonchli xarid qiling.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== CATALOG MAIN WORKSPACE ==================== -->
+    <section class="catalog-section section-padding">
+        <div class="container">
+            <div class="catalog-layout">
+                <!-- LEFT SIDEBAR FILTERS -->
+                <aside class="catalog-sidebar" id="catalogSidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fa-solid fa-sliders"></i> Filtrlar</h3>
+                        <button type="button" class="btn-reset-filters" id="resetFiltersBtn">
+                            <i class="fa-solid fa-rotate-left"></i> Tozalash
+                        </button>
+                    </div>
+
+                    <!-- Filter 1: Search inside catalog -->
+                    <div class="filter-block">
+                        <h4>Model yoki kalit so'z</h4>
+                        <div class="sidebar-search">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="catalogSearchInput" placeholder="Masalan: Daytona, Moonwatch...">
+                        </div>
+                    </div>
+
+                    <!-- Filter 2: Brands -->
+                    <div class="filter-block">
+                        <h4>Brendlar</h4>
+                        <div class="filter-options-list" id="brandFilterGroup">
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Rolex" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Rolex</span>
+                                <span class="count-pill">3</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Omega" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Omega</span>
+                                <span class="count-pill">2</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Patek Philippe" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Patek Philippe</span>
+                                <span class="count-pill">2</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Audemars Piguet" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Audemars Piguet</span>
+                                <span class="count-pill">2</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Tag Heuer" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">TAG Heuer</span>
+                                <span class="count-pill">2</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="Hublot" class="filter-brand">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Hublot</span>
+                                <span class="count-pill">1</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Filter 3: Price Range -->
+                    <div class="filter-block">
+                        <div class="filter-title-row">
+                            <h4>Maksimal Narx</h4>
+                            <span class="price-range-badge" id="maxPriceLabel">$50,000</span>
+                        </div>
+                        <input type="range" min="3000" max="50000" step="500" value="50000" id="priceRangeSlider" class="bright-range">
+                        <div class="range-limits">
+                            <span>$3,000</span>
+                            <span>$50,000+</span>
+                        </div>
+                    </div>
+
+                    <!-- Filter 4: Movement / Type -->
+                    <div class="filter-block">
+                        <h4>Mexanizm Turi</h4>
+                        <div class="filter-chips" id="typeFilterGroup">
+                            <button type="button" class="chip-btn active" data-type="all">Barchasi</button>
+                            <button type="button" class="chip-btn" data-type="Avtomatik">Avtomatik</button>
+                            <button type="button" class="chip-btn" data-type="Xronograf">Xronograf</button>
+                            <button type="button" class="chip-btn" data-type="Mexanika">Mexanika</button>
+                            <button type="button" class="chip-btn" data-type="Kvars">Kvars</button>
+                        </div>
+                    </div>
+
+                    <!-- Filter 5: Collection Tag -->
+                    <div class="filter-block">
+                        <h4>Kolleksiya Holati</h4>
+                        <div class="filter-options-list">
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="bestseller" class="filter-tag">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Xit Sotuvlar</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="new" class="filter-tag">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Yangi Kolleksiya</span>
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" value="sale" class="filter-tag">
+                                <span class="checkmark"></span>
+                                <span class="label-text">Chegirmadagi Modellar</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Promo Mini Card in Sidebar -->
+                    <div class="sidebar-promo-card">
+                        <span class="mini-badge">VIP KONSULTATSIYA</span>
+                        <h4>Soat tanlashda ikkilanyapsizmi?</h4>
+                        <p>Shaxsiy soatsoz mutaxassisimiz sizga eng mos modelni tanlashga yordam beradi.</p>
+                        <a href="about.html#contact" class="btn btn-gold-glow btn-sm btn-block">Mutaxassis bilan bog'lanish</a>
+                    </div>
+                </aside>
+
+                <!-- RIGHT MAIN CATALOG AREA -->
+                <div class="catalog-main">
+                    <!-- Top Toolbar -->
+                    <div class="catalog-toolbar">
+                        <div class="toolbar-left">
+                            <button type="button" class="btn btn-outline-bright btn-sm mobile-filter-btn" id="mobileFilterToggle">
+                                <i class="fa-solid fa-filter"></i> Filtrlar
+                            </button>
+                            <p class="results-count" id="catalogResultsCount">
+                                Ko'rsatilmoqda: <strong>12</strong> ta model
+                            </p>
+                        </div>
+
+                        <div class="toolbar-right">
+                            <div class="sort-box">
+                                <label for="catalogSortSelect"><i class="fa-solid fa-arrow-up-wide-short"></i> Saralash:</label>
+                                <select id="catalogSortSelect" class="bright-select">
+                                    <option value="featured">Tavsiya etilgan</option>
+                                    <option value="price-asc">Narx: Arzondan qimmatga</option>
+                                    <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                                    <option value="rating-desc">Eng yuqori reyting</option>
+                                    <option value="name-asc">Nomi bo'yicha (A-Z)</option>
+                                </select>
+                            </div>
+
+                            <div class="view-switcher">
+                                <button type="button" class="view-btn active" id="gridViewBtn" title="Katak ko'rinish">
+                                    <i class="fa-solid fa-grip"></i>
+                                </button>
+                                <button type="button" class="view-btn" id="listViewBtn" title="Ro'yxat ko'rinish">
+                                    <i class="fa-solid fa-list"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Active Filters Chips Bar -->
+                    <div class="active-filters-bar" id="activeFiltersBar"></div>
+
+                    <!-- Dynamic Products Grid -->
+                    <div class="products-grid catalog-grid" id="catalogProductsGrid">
+                        <!-- Rendered by main.js -->
+                    </div>
+
+                    <!-- Empty State (when no products match filters) -->
+                    <div class="empty-catalog-state" id="emptyCatalogState" style="display: none;">
+                        <div class="empty-icon-wrap">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <h3>Mos keluvchi soat topilmadi</h3>
+                        <p>Tanlangan filtr parametrlarini biroz o'zgartiring yoki barcha filtrlarni qayta tiklang.</p>
+                        <button type="button" class="btn btn-primary-bright" id="emptyResetBtn">
+                            <i class="fa-solid fa-rotate-left"></i> Barcha filtrlarni tozalash
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPARE WATCHES SECTION ==================== -->
+    <section class="compare-section section-padding bg-soft-bright" id="compareSection">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <span class="section-kicker kicker-cyan">TEXNIK SOLISHTIRUV</span>
+                    <h2 class="section-title">Modellarni Yonma-Yon Solishtiring</h2>
+                </div>
+                <span class="compare-hint"><i class="fa-solid fa-circle-info"></i> Kartochkadagi <i class="fa-solid fa-code-compare"></i> tugmasini bosib soat qo'shing</span>
+            </div>
+
+            <div class="compare-table-wrapper" id="compareTableContainer">
+                <!-- Populated dynamically by main.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <div class="logo-icon-wrap">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="logo-text-wrap">
+                            <span class="logo-title">LUX <span>WATCHES</span></span>
+                            <span class="logo-subtitle">GENEVE &bull; TASHKENT</span>
+                        </div>
+                    </a>
+                    <p class="footer-about">
+                        2016-yildan buyon O'zbekistonda Shveytsariya va jahon soatsozlik san'atining eng sara namunalarini rasmiy kafolat bilan taqdim etib kelmoqdamiz.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="products.html">Barcha soatlar katalogi</a></li>
+                        <li><a href="products.html?filter=bestseller">Xit sotuvlar</a></li>
+                        <li><a href="about.html">Kompaniya tarixi</a></li>
+                        <li><a href="about.html#service">Servis va ta'mirlash</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Mashhur Brendlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?brand=Rolex">Rolex</a></li>
+                        <li><a href="products.html?brand=Omega">Omega</a></li>
+                        <li><a href="products.html?brand=Patek Philippe">Patek Philippe</a></li>
+                        <li><a href="products.html?brand=Audemars Piguet">Audemars Piguet</a></li>
+                        <li><a href="products.html?brand=Tag Heuer">TAG Heuer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Butik Manzili</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi, 107B</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+998 (71) 200-88-99</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 10:00 — 21:00</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>vip@luxwatches.uz</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUX WATCHES Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-badges">
+                    <span class="pay-pill">UZCARD</span>
+                    <span class="pay-pill">HUMO</span>
+                    <span class="pay-pill">VISA</span>
+                    <span class="pay-pill">MASTERCARD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Sizning Savatchangiz</h3>
+            <button class="close-drawer-btn" id="closeCartBtn" aria-label="Yopish">&times;</button>
+        </div>
+        <div class="drawer-body" id="cartItemsContainer"></div>
+        <div class="drawer-footer">
+            <div class="cart-summary-row">
+                <span>Yetkazib berish:</span>
+                <span class="text-emerald">Bepul (Sug'urtalangan)</span>
+            </div>
+            <div class="cart-summary-row total-row">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">$0</strong>
+            </div>
+            <button class="btn btn-primary-bright btn-block" id="checkoutBtn">
+                <span>Buyurtmani Rasmiylashtirish</span>
+                <i class="fa-solid fa-lock"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== QUICK VIEW MODAL ==================== -->
+    <div class="modal-backdrop" id="quickViewModal">
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeQuickViewBtn">&times;</button>
+            <div class="modal-body-grid" id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- ==================== SEARCH OVERLAY MODAL ==================== -->
+    <div class="search-modal" id="searchModal">
+        <button class="search-close" id="closeSearchBtn">&times;</button>
+        <div class="search-modal-inner">
+            <span class="section-kicker kicker-gold">TEZKOR QIDIRUV</span>
+            <h2>Qaysi soatni izlayapsiz?</h2>
+            <div class="search-input-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="globalSearchInput" placeholder="Masalan: Rolex Submariner, Omega, Oltin, Xronograf...">
+            </div>
+            <div class="search-results-list" id="globalSearchResults"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+</html>
